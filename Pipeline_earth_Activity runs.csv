@@ -1,0 +1,13 @@
+"Activity name","Activity status","Error","Run start","Duration","Input","Output"
+"Set variable1","Succeeded","","12/12/2026, 1:19:17 PM","Less than 1s","{
+    ""variableName"": ""pipeline_bronze"",
+    ""value"": ""2026-12-12T12:19:17.3417529Z""
+}","{
+    ""name"": ""pipeline_bronze"",
+    ""value"": ""2026-12-12T12:19:17.5047813Z""
+}"
+"Notebook_bronze","Inactive","","12/12/2026, 1:19:17 PM","Less than 1s","{}","{
+    ""message"": ""The activity Notebook_bronze is inactive, and its status was set to Succeeded"",
+    ""state"": ""Inactive"",
+    ""markedAs"": ""Succeeded""
+}"
